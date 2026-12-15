@@ -88,12 +88,3 @@ The system consists of three major sections:
 - Coastal safety monitoring.
 - Maritime advisory systems.
 
-
-
-
-
-
-
----
-
-**⭐ If you find this project interesting, consider giving this repository a star!**
